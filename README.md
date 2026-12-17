@@ -13,7 +13,7 @@
   <a href="https://github.com/albinzo/enwani/raw/main/Enwani-v1.0.16.apk">⬇️ حمّل التطبيق · Download Enwani v1.0.16</a>
 </h3>
 
-<p align="center"><sub>ملف APK · Android 9 أو أحدث · التطبيق ينبهك إذا نزل إصدار جديد</sub></p>
+<p align="center"><sub>ملف APK · 4.3 MB · Android 9 أو أحدث</sub></p>
 
 ---
 
@@ -36,8 +36,6 @@
 4. اضغط **«اسمح»** لسجل المكالمات، حتى تظهر آخر الأرقام اللي اتصلت بك.
 5. اضغط **«أضف الأداة للشاشة الرئيسية»** واختر الشكل: بطاقة، شريط، أو أيقونة.
 
-**التحديث:** التطبيق يتحقق مرة في اليوم، وتقدر تضغط «تحقق من التحديثات» أسفل الشاشة. نزّل الإصدار الجديد وثبّته فوق الحالي، وبياناتك تبقى.
-
 <details>
 <summary><b>ظهرت رسالة «إعداد مقيّد»؟</b></summary>
 <br>
@@ -46,7 +44,7 @@
 
 ### الخصوصية
 
-كل بياناتك تبقى على جوالك فقط. التطبيق لا يرسل شيئاً عنك لأي خادم، ويقرأ سجل المكالمات فقط ليعرض آخر الأرقام. يتصل بالإنترنت لشيء واحد: قراءة ملف `version.json` من هذه الصفحة مرة في اليوم ليعرف إن كان هناك تحديث.
+كل بياناتك تبقى على جوالك فقط. التطبيق لا يرسل شيئاً لأي خادم، ويقرأ سجل المكالمات فقط ليعرض آخر الأرقام.
 
 </div>
 
@@ -69,8 +67,6 @@ One tap sends your **house photos**, **Saudi national address** and **Google Map
 4. Tap **Allow** for call logs so your recent callers show up.
 5. Tap **Add widget to home screen** and pick a style: card, strip or icon.
 
-**Updates:** the app checks once a day, or tap *Check for updates* at the bottom of the screen. Download the new version and install it over the old one; your data stays.
-
 <details>
 <summary><b>Android says “Restricted setting”?</b></summary>
 <br>
@@ -79,7 +75,7 @@ App info → <b>⋮</b> → <i>Allow restricted settings</i>, then go back and t
 
 ### Privacy
 
-Everything stays on your phone. The app sends nothing about you to any server and reads the call log only to list recent numbers. It goes online for one thing: reading `version.json` from this repo once a day to see if there's an update.
+Everything stays on your phone. The app sends nothing to any server and reads the call log only to list recent numbers.
 
 ---
 
