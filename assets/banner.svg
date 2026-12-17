@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="عنواني Enwani: send your house photos, national address and map pin on WhatsApp in one tap">
+  <rect width="1280" height="440" rx="32" fill="#17130B"/>
+  <circle cx="1120" cy="-40" r="260" fill="#231F17"/>
+  <circle cx="120" cy="480" r="200" fill="#1F1B13"/>
+
+  <!-- phone -->
+  <g transform="translate(70 40)">
+    <rect width="240" height="420" rx="36" fill="#39342B"/>
+    <rect x="8" y="8" width="224" height="404" rx="30" fill="#17130B"/>
+    <rect x="24" y="40" width="192" height="36" rx="18" fill="#2E2921"/>
+    <rect x="24" y="96" width="192" height="56" rx="14" fill="#2E2921"/>
+    <circle cx="190" cy="124" r="14" fill="#633F00"/>
+    <rect x="80" y="114" width="80" height="10" rx="5" fill="#EBE1D4"/>
+    <rect x="100" y="130" width="60" height="7" rx="3.5" fill="#9E8E7C"/>
+    <circle cx="50" cy="124" r="16" fill="#F5BD6F"/>
+    <path d="M43 124l14-6-4 6 4 6z" fill="#452B00"/>
+    <rect x="24" y="158" width="192" height="56" rx="6" fill="#231F17"/>
+    <circle cx="190" cy="186" r="14" fill="#39342B"/>
+    <rect x="80" y="176" width="80" height="10" rx="5" fill="#D5C4B0"/>
+    <rect x="110" y="192" width="50" height="7" rx="3.5" fill="#7A6D5E"/>
+    <circle cx="50" cy="186" r="16" fill="#39342B"/>
+    <rect x="24" y="220" width="192" height="56" rx="14" fill="#231F17"/>
+    <circle cx="190" cy="248" r="14" fill="#39342B"/>
+    <rect x="80" y="238" width="80" height="10" rx="5" fill="#D5C4B0"/>
+    <rect x="120" y="254" width="40" height="7" rx="3.5" fill="#7A6D5E"/>
+    <circle cx="50" cy="248" r="16" fill="#39342B"/>
+  </g>
+
+  <!-- pin -->
+  <g transform="translate(1040 110)">
+    <path d="M60 0C27 0 0 26 0 59c0 44 60 101 60 101s60-57 60-101C120 26 93 0 60 0z" fill="#F5BD6F"/>
+    <path d="M60 30l26 22v30H34V52z" fill="#452B00"/>
+    <rect x="53" y="62" width="14" height="20" rx="2" fill="#F5BD6F"/>
+  </g>
+
+  <text x="960" y="170" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Sans Arabic','Segoe UI',Tahoma,sans-serif" font-size="88" font-weight="700" fill="#EBE1D4">عنواني</text>
+  <text x="960" y="232" text-anchor="end" font-family="'Roboto Flex',Roboto,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="500" fill="#F5BD6F">Enwani</text>
+  <text x="960" y="300" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Sans Arabic','Segoe UI',Tahoma,sans-serif" font-size="28" fill="#D5C4B0">ضغطة وحدة ترسل موقع بيتك للمندوب على واتساب</text>
+  <text x="960" y="344" text-anchor="end" font-family="'Roboto Flex',Roboto,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#9E8E7C">One tap sends your home to the delivery driver on WhatsApp</text>
+</svg>
