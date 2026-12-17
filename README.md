@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.24-F5BD6F?style=for-the-badge&labelColor=17130B" alt="Version 1.0.24">
+  <img src="https://img.shields.io/badge/version-1.0.27-F5BD6F?style=for-the-badge&labelColor=17130B" alt="Version 1.0.27">
   <img src="https://img.shields.io/badge/Android-9%2B-F5BD6F?style=for-the-badge&logo=android&logoColor=white&labelColor=17130B" alt="Android 9+">
   <img src="https://img.shields.io/badge/price-free-F5BD6F?style=for-the-badge&labelColor=17130B" alt="Free">
   <img src="https://img.shields.io/badge/data-on%20your%20phone%20only-F5BD6F?style=for-the-badge&labelColor=17130B" alt="Data stays on your phone">
 </p>
 
 <h3 align="center">
-  <a href="https://github.com/albinzo/enwani/releases/latest/download/Enwani.apk">⬇️ حمّل التطبيق · Download Enwani v1.0.24</a>
+  <a href="https://github.com/albinzo/enwani/releases/latest/download/Enwani.apk">⬇️ حمّل التطبيق · Download Enwani v1.0.27</a>
 </h3>
 
 <p align="center"><sub>ملف APK · 2 MB · Android 9 أو أحدث</sub></p>
@@ -80,5 +80,5 @@ Everything stays on your phone. The app sends nothing to any server and reads th
 ---
 
 <p align="center">
-  <sub>Designed by <a href="https://x.com/binzouman">Binzo</a> · v1.0.24</sub>
+  <sub>Designed by <a href="https://x.com/binzouman">Binzo</a> · v1.0.27</sub>
 </p>
