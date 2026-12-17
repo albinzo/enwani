@@ -10,7 +10,7 @@
 </p>
 
 <h3 align="center">
-  <a href="https://github.com/albinzo/enwani/raw/main/Enwani-v1.0.24.apk">⬇️ حمّل التطبيق · Download Enwani v1.0.24</a>
+  <a href="https://github.com/albinzo/enwani/releases/latest/download/Enwani.apk">⬇️ حمّل التطبيق · Download Enwani v1.0.24</a>
 </h3>
 
 <p align="center"><sub>ملف APK · 2 MB · Android 9 أو أحدث</sub></p>
@@ -30,7 +30,7 @@
 
 ### طريقة التثبيت
 
-1. افتح [رابط التحميل](https://github.com/albinzo/enwani/raw/main/Enwani-v1.0.24.apk) من جوالك ونزّل الملف.
+1. افتح [رابط التحميل](https://github.com/albinzo/enwani/releases/latest/download/Enwani.apk) من جوالك ونزّل الملف.
 2. افتحه واضغط **«تثبيت»**. إذا طلب الجوال، اسمح بالتثبيت من هذا المصدر.
 3. افتح **«عنواني»** وأضف صور البيت (حتى ٤)، والعنوان الوطني المختصر، والرسالة.
 4. اضغط **«اسمح»** لسجل المكالمات، حتى تظهر آخر الأرقام اللي اتصلت بك.
@@ -61,7 +61,7 @@ One tap sends your **house photos**, **Saudi national address** and **Google Map
 
 ### How to install
 
-1. Open the [download link](https://github.com/albinzo/enwani/raw/main/Enwani-v1.0.24.apk) on your phone and download the file.
+1. Open the [download link](https://github.com/albinzo/enwani/releases/latest/download/Enwani.apk) on your phone and download the file.
 2. Open it and tap **Install**. If asked, allow installs from this source.
 3. Open **Enwani** and add your house photos (up to 4), short national address and message.
 4. Tap **Allow** for call logs so your recent callers show up.
