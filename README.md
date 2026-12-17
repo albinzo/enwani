@@ -19,7 +19,7 @@
 
 <div dir="rtl" align="right">
 
-## المندوب يتصل ويسأل: «وين بيتكم؟»
+## المندوب يتصل ويقول: «أرسل العنوان»
 
 ضغطة وحدة ترسل له على واتساب **صور البيت**، و**العنوان الوطني**، و**رابط الموقع**. بالعربي أو بالإنجليزي أو الاثنين.
 
@@ -50,7 +50,7 @@
 
 ---
 
-## Driver calling to ask where you live?
+## The driver calls and says: “Send me the address”
 
 One tap sends your **house photos**, **Saudi national address** and **Google Maps pin** on WhatsApp, in Arabic, English or both.
 
